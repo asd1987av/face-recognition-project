@@ -1,0 +1,9 @@
+*.pt
+*.pth
+*.ckpt
+aligned/
+aligned.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
