@@ -1,0 +1,14 @@
+# Основные зависимости проекта.
+# В Google Colab почти всё уже установлено, отдельно ставится только facenet-pytorch.
+torch>=2.0
+torchvision>=0.15
+numpy
+pandas
+matplotlib
+pillow
+opencv-python
+scikit-image
+scikit-learn
+tqdm
+facenet-pytorch     # только для задания 3 (детектор MTCNN)
+kagglehub           # для скачивания CelebA в задании 1
